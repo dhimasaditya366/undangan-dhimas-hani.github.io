@@ -113,7 +113,7 @@ export const WHATSAPP_INVITE_TEMPLATE = [
   "",
   "👉 {link}",
   "",
-  "_Mohon isi RSVP melalui link di atas. QR Code yang Anda dapatkan setelah RSVP akan digunakan untuk check-in di lokasi acara._",
+  "_Mohon isi RSVP melalui link di atas._",
   "",
   "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.",
   "",

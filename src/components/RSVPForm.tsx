@@ -8,6 +8,9 @@ import { GoldDivider } from "./GoldDivider";
 import { QRCodeFromString } from "./QRCodeFromString";
 import { createQrPayload, getGuestFromUrl } from "@/lib/wedding-utils";
 
+// Sementara disembunyikan. Set ke true untuk menampilkan QR kehadiran lagi.
+const SHOW_QR = false;
+
 type RsvpData = {
   name: string;
   phone: string;
@@ -291,7 +294,8 @@ export const RSVPForm = () => {
                   <p className="font-sans text-text-light/80 mb-4">Konfirmasi hadir untuk {guestName} telah tersimpan.</p>
                 ) : null}
                 <p className="font-sans text-gold-warm mb-8">Kami menantikan kehadiran Anda di hari bahagia kami.</p>
-                {qrValue ? (
+                {/* QR kehadiran disembunyikan sementara — ubah SHOW_QR jadi true untuk menampilkan lagi */}
+                {SHOW_QR && qrValue ? (
                   <div className="rounded-3xl border border-gold-warm/20 bg-black/10 p-6 mx-auto max-w-md">
                     <h4 className="text-lg text-gold-warm mb-3">QR Kehadiran</h4>
                     <p className="text-text-light/80 mb-5">Tunjukkan QR ini saat check-in di pintu masuk.</p>
